@@ -1,0 +1,6 @@
+{
+  "name": "Assistente Inteligente de Consulta de CEP",
+  "description": "Assistente virtual em português brasileiro que utiliza Google Gemini e a API ViaCEP para interpretar perguntas e consultar endereços brasileiros por CEP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
